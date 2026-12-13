@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.vscode/
+evidence.txt
+server.log
+.DS_Store
